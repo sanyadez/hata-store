@@ -3,7 +3,7 @@ services:
   vocechat:
     environment:
       TZ: "${TZ:-UTC}"
-    image: privoce/vocechat-server:v0.5.40
+    image: privoce/vocechat-server:v0.5.41
     deploy:
       resources:
         reservations:
