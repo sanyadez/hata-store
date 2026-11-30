@@ -1,7 +1,7 @@
 # Apache-2.0, changed for Hata Store: see NOTICE
 services:
   anythingllm:
-    image: mintplexlabs/anythingllm:latest@sha256:d4f908a2f620456c5833b3abb72bb9d7ee79830969e6c2e76662c666812a823f
+    image: mintplexlabs/anythingllm:latest@sha256:98da7eaf1dcac3bc684556c340eeec69a056dc6d0133795d65c0189a5332e42a
     ports:
       - "${WEB_PORT:-3051}:3001"
     cap_add:
