@@ -28,7 +28,7 @@ services:
         condition: service_healthy
 
   db:
-    image: mariadb:12.3.3
+    image: mariadb:12.3.4
     restart: unless-stopped
     volumes:
       - ${APP_DATA:-.}/db:/var/lib/mysql
