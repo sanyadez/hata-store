@@ -1,6 +1,6 @@
 services:
   app:
-    image: fireflyiii/core:version-6.7.9
+    image: fireflyiii/core:version-6.7.12
     restart: unless-stopped
     ports:
       - ${WEB_PORT:-8080}:8080
