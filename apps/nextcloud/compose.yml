@@ -1,6 +1,6 @@
 services:
   nextcloud:
-    image: nextcloud:35.0.2-apache
+    image: nextcloud:35.0.3-apache
     restart: unless-stopped
     ports:
       - ${WEB_PORT:-8081}:80
@@ -23,7 +23,7 @@ services:
       - redis
 
   cron:
-    image: nextcloud:35.0.2-apache
+    image: nextcloud:35.0.3-apache
     restart: unless-stopped
     entrypoint: /cron.sh
     volumes:
