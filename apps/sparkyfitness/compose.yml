@@ -16,7 +16,7 @@ services:
       start_period: 30s
 
   sparkyfitness-server:
-    image: codewithcj/sparkyfitness_server:v1.12.1
+    image: codewithcj/sparkyfitness_server:v1.13.2
     restart: unless-stopped
     environment:
       SPARKY_FITNESS_DB_HOST: sparkyfitness-db
