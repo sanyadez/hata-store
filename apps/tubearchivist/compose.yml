@@ -1,6 +1,6 @@
 services:
   tubearchivist:
-    image: bbilly1/tubearchivist:v0.6.0
+    image: bbilly1/tubearchivist:v0.6.1
     restart: unless-stopped
     ports:
       - ${WEB_PORT:-8000}:8000
