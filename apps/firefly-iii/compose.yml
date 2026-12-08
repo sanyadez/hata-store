@@ -46,7 +46,7 @@ services:
 
   # Runs Firefly III's daily jobs (recurring transactions, bills, exchange rates) at 03:00.
   cron:
-    image: alpine:3.24.4
+    image: alpine:3.25.0
     restart: unless-stopped
     command:
       - sh
