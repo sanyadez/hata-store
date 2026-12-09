@@ -1,7 +1,7 @@
 # Apache-2.0, changed for Hata Store: see NOTICE
 services:
   homebridge:
-    image: homebridge/homebridge:latest@sha256:5a76d945dd24250b1886f13f14fd65bb3ccc8489eaf57a23dd336cff1cf436ba
+    image: homebridge/homebridge:latest@sha256:f99be1037ec7e221e3e2d75f4b0f0d6a8d5694bff499d6c245f3881c48f4db14
     restart: always
     network_mode: host
     volumes:
