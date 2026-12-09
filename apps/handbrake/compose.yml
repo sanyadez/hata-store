@@ -1,7 +1,7 @@
 # Apache-2.0, changed for Hata Store: see NOTICE
 services:
   handbrake:
-    image: jlesage/handbrake:v26.11.2
+    image: jlesage/handbrake:v26.12.1
     ports:
       - "${WEB_PORT:-5800}:5800"
     privileged: true
