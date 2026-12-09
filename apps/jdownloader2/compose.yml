@@ -1,7 +1,7 @@
 # Apache-2.0, changed for Hata Store: see NOTICE
 services:
   jdownloader2:
-    image: jlesage/jdownloader-2:v26.11.2
+    image: jlesage/jdownloader-2:v26.12.1
     restart: unless-stopped
     environment:
       USER_ID: "${PUID:-1000}"
