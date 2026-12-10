@@ -25,7 +25,7 @@ services:
     depends_on:
       - monica-db
   monica-db:
-    image: mariadb:11.8.9
+    image: mariadb:11.8.10
     deploy:
       resources:
         reservations:
