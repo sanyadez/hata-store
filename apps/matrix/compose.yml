@@ -1,6 +1,6 @@
 services:
   homeserver:
-    image: ghcr.io/continuwuity/continuwuity:v26.9.4
+    image: ghcr.io/continuwuity/continuwuity:v26.11.1
     restart: unless-stopped
     volumes:
       - ${APP_DATA:-.}/db:/var/lib/continuwuity
