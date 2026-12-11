@@ -4,7 +4,7 @@ services:
     environment:
       TZ: "${TZ:-UTC}"
       N8N_SECURE_COOKIE: "false"
-    image: n8nio/n8n:2.50.5
+    image: n8nio/n8n:2.50.8
     deploy:
       resources:
         reservations:
