@@ -27,7 +27,7 @@ services:
       - archivist-redis
 
   archivist-redis:
-    image: redis:8.12.0
+    image: redis:8.12.1
     restart: unless-stopped
     volumes:
       - ${APP_DATA:-.}/redis:/data
