@@ -10,7 +10,7 @@ services:
       LOG_EVENTS: true
     command:
       []
-    image: ghcr.io/getalby/hub:v1.24.9
+    image: ghcr.io/getalby/hub:v1.24.10
     deploy:
       resources:
         reservations:
