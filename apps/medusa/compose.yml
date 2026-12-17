@@ -7,7 +7,7 @@ services:
           memory: 7848M
     environment:
       TZ: "${TZ:-UTC}"
-    image: pymedusa/medusa:master@sha256:0caf2991d15030b99864158144903c1d2b5f4f9ff019ec4450c4f1cb33569857
+    image: pymedusa/medusa:master@sha256:4137a011167feb123703098769aa05fe39aedeab44c72ca261d0d5f4a3d8ba8b
     ports:
       - "${WEB_PORT:-8081}:8081"
     restart: unless-stopped
