@@ -46,5 +46,5 @@ services:
       MARIADB_AUTO_UPGRADE: "1"
 
   redis:
-    image: redis:8.12.1
+    image: redis:8.12.2
     restart: unless-stopped
