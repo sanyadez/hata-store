@@ -1,6 +1,6 @@
 services:
   whisper:
-    image: rhasspy/wyoming-whisper:3.12.0
+    image: rhasspy/wyoming-whisper:3.13.0
     restart: unless-stopped
     ports:
       - ${WYOMING_PORT:-10300}:10300
