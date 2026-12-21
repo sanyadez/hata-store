@@ -1,6 +1,6 @@
 services:
   code-server:
-    image: linuxserver/code-server:4.149.1
+    image: linuxserver/code-server:4.150.0
     restart: unless-stopped
     ports:
       - ${WEB_PORT:-8443}:8443
