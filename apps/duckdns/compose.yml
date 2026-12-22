@@ -1,7 +1,7 @@
 # Apache-2.0, changed for Hata Store: see NOTICE
 services:
   duckdns:
-    image: lscr.io/linuxserver/duckdns:latest@sha256:54b234dad43038a0c8192c3e4c295e0d2eab2dde7a4f247fadf5417bcde259ec
+    image: lscr.io/linuxserver/duckdns:latest@sha256:9d0559727f19721dbb851ff69a7566bf9f61202ba961d2dc5a52833730bef786
     network_mode: host
     environment:
       PUID: "${PUID:-1000}"
