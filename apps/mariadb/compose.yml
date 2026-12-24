@@ -1,7 +1,7 @@
 # Apache-2.0, changed for Hata Store: see NOTICE
 services:
   mariadb:
-    image: linuxserver/mariadb:11.8.9
+    image: linuxserver/mariadb:11.8.10
     restart: unless-stopped
     environment:
       PUID: "${PUID:-1000}"
