@@ -1,7 +1,7 @@
 # Apache-2.0, changed for Hata Store: see NOTICE
 services:
   node-red:
-    image: nodered/node-red:4.1.18-22
+    image: nodered/node-red:4.1.20-22
     deploy:
       resources:
         reservations:
