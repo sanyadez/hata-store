@@ -1,6 +1,6 @@
 services:
   speedtest-tracker:
-    image: linuxserver/speedtest-tracker:1.15.2
+    image: linuxserver/speedtest-tracker:1.15.3
     restart: unless-stopped
     ports:
       - ${WEB_PORT:-8098}:80
