@@ -1,7 +1,7 @@
 # Apache-2.0, changed for Hata Store: see NOTICE
 services:
   teable:
-    image: teableio/teable:latest@sha256:daae4151e112811f0a59b178a8076393112fbc00ed2b6490dc0d10b696bd4af8
+    image: teableio/teable:latest@sha256:bcbfb2cdfe536032a69a3edae2c5ab725615f175006119f675b5cf6109012aae
     restart: unless-stopped
     deploy:
       resources:
