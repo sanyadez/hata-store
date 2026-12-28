@@ -64,7 +64,7 @@ services:
         source: "${APP_DATA:-.}/data"
         target: /data
   archivebox_sonic:
-    image: archivebox/sonic:1.4.9
+    image: archivebox/sonic:1.10.2
     deploy:
       resources:
         reservations:
