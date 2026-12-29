@@ -1,7 +1,7 @@
 # Apache-2.0, changed for Hata Store: see NOTICE
 services:
   docmost:
-    image: docmost/docmost:0.98.1
+    image: docmost/docmost:0.98.2
     deploy:
       resources:
         reservations:
