@@ -1,7 +1,7 @@
 # Apache-2.0, changed for Hata Store: see NOTICE
 services:
   databag:
-    image: balzack/databag:0.1.18
+    image: balzack/databag:0.1.19
     restart: unless-stopped
     ports:
       - "${WEB_PORT:-7000}:7000"
