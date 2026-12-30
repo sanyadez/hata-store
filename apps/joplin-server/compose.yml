@@ -1,6 +1,6 @@
 services:
   app:
-    image: joplin/server:3.7.6
+    image: joplin/server:3.8.1
     restart: unless-stopped
     depends_on:
       db:
